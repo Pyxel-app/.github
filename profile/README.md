@@ -6,6 +6,8 @@ Company data, documents and workflows in one place. Your teams work in the app. 
 
 ## Connect your AI
 
+Add Pyxel as a custom connector in Claude, ChatGPT or any MCP client:
+
 ```
 https://app.trypyxel.com/mcp
 ```
@@ -17,4 +19,4 @@ Listed in the official MCP Registry as `com.trypyxel/pyxel-ai`.
 - [Website](https://trypyxel.com)
 - [Help center](https://help.trypyxel.com)
 
-Data hosted in Europe. GDPR compliant. Built in Paris.
+Built in Paris. Data hosted in Europe, GDPR compliant.
